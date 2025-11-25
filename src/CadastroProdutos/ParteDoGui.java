@@ -34,7 +34,6 @@ public class ParteDoGui extends JFrame {
         add(painelBotoes, BorderLayout.NORTH);
         add(new JScrollPane(tabela), BorderLayout.CENTER);
 
-        // Eventos dos botões
         btnCadastrar.addActionListener(e -> cadastrarProduto());
         btnListar.addActionListener(e -> listarProdutos());
         btnAtualizar.addActionListener(e -> atualizarProduto());
